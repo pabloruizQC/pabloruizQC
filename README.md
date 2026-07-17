@@ -1,16 +1,19 @@
-# Hi, I'm Pablo Ruiz 👋
+# Pablo Ruiz
 
-Materials Science & Engineering graduate student at the **University of Tennessee, Knoxville** — working at the intersection of materials, physics, and machine learning.
+Graduate student, Materials Science & Engineering — University of Tennessee, Knoxville.
+I work at the intersection of materials, physics, and machine learning: numerical modeling, Bayesian methods, and ML-driven experimentation.
 
-## 🗺️ Repository map
+## Work
 
-| Repository | What's inside |
+| Repository | Contents |
 |---|---|
-| **[MSE-510-Spring-2026](https://github.com/pabloruizQC/MSE-510-Spring-2026)** | 📚 My main portfolio — full semester of *Machine Learning for Materials Science*: numerical methods, symbolic regression (PySR), physics-informed neural networks, Bayesian inference, Gaussian processes, and closed-loop active learning. Homework, hackathon, and exam solutions plus organized lecture references |
-| [MSE--1-Hackathon](https://github.com/pabloruizQC/MSE--1-Hackathon) | ⚡ My first scientific-computing hackathon: nonlinear solvers, stability analysis, and potential-energy-surface reconstruction *(now absorbed into the portfolio above)* |
+| **[MSE-510-Spring-2026](https://github.com/pabloruizQC/MSE-510-Spring-2026)** | Complete portfolio for *Machine Learning for Materials Science*: numerical methods, symbolic regression (PySR), physics-informed neural networks, Bayesian inference, Gaussian processes, and closed-loop active learning — homework, hackathons, and exams, organized by course module |
+| [MSE--1-Hackathon](https://github.com/pabloruizQC/MSE--1-Hackathon) | Scientific-computing hackathon: nonlinear solvers, stability analysis, potential-energy-surface reconstruction |
 
-## 🔧 Toolbox
+## Stack
 
-`Python` · `NumPy/SciPy` · `scikit-learn` · `PyTorch` · `GPyTorch/BoTorch` · `GPax/JAX` · `PySR` · `PyMC` · Google Colab
+Python · NumPy/SciPy · scikit-learn · PyTorch · GPyTorch/BoTorch · GPax/JAX · PySR · PyMC · Google Colab
 
-📫 pruizcre@vols.utk.edu
+## Contact
+
+pruizcre@vols.utk.edu · [GitHub](https://github.com/pabloruizQC)
